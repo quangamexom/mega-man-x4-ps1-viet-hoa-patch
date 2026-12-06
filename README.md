@@ -11,8 +11,8 @@ Vào [Releases](https://github.com/quangamexom/mega-man-x4-ps1-viet-hoa-patch/re
 
 | Gói | Dành cho ai | Dung lượng |
 | --- | --- | --- |
-| `MegaManX4_VietHoa_PS1.zip` | Trải nghiệm bản thường | 324 MB |
-| `MegaManX4_VietHoa_Ultimate.zip` | Tự bật chế độ bí mật X tím / Black Zero | 324 MB |
+| [Tải bản thường — ZIP](https://github.com/quangamexom/mega-man-x4-ps1-viet-hoa-patch/releases/download/2026.12.06/MegaManX4_VietHoa_PS1.zip) | Trải nghiệm bản thường | 324 MB |
+| [Tải bản Ultimate — ZIP](https://github.com/quangamexom/mega-man-x4-ps1-viet-hoa-patch/releases/download/2026.12.06/MegaManX4_VietHoa_Ultimate.zip) | Tự bật chế độ bí mật X tím / Black Zero | 324 MB |
 
 Mỗi ZIP có công cụ Windows `BAM_DE_VIET_HOA.exe`, patch BPS và hướng dẫn. Không cần tải mục “Source code” để chơi. Gói không chứa ROM hoàn chỉnh.
 
